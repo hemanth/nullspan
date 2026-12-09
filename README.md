@@ -1,5 +1,7 @@
 # nullspan
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.12539-b31b1b.svg)](https://arxiv.org/abs/2612.12539)
+
 Single-pass System One structured extraction, multi-numeric contract disambiguation, calibrated `p_null` abstention, character-offset `[start, end]` spans, calibrated `noul`/`choice`/`score` `/v1/systemone` decisions, cross-field algebraic invariant verification, and calibrated quantile estimation (`p10`, `median`, `p90`) in JavaScript, Python, and Browser WebAssembly ONNX (`512`-token context + long-document windowing).
 
 - **Interactive Playground (Browser WASM ONNX + Zero-Dep Engine)**: [https://hemanth.github.io/nullspan/](https://hemanth.github.io/nullspan/)
@@ -153,3 +155,21 @@ See full methodology, proper scoring definitions, Open vs Sealed pool tables, an
 ## License
 
 MIT © [Hemanth.HM](https://h3manth.com)
+
+## Citation
+
+If you use **Nullspan** in your research, please cite:
+
+```bibtex
+@article{hemanth2026nullspan,
+  title={Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens},
+  author={Hemanth HM},
+  journal={arXiv preprint arXiv:2612.12539},
+  year={2026},
+  eprint={2612.12539},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.48550/arXiv.2612.12539},
+  url={https://arxiv.org/abs/2612.12539}
+}
+```

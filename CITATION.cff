@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Nullspan in your research or software, please cite the arXiv paper below."
+type: software
+title: "Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens"
+authors:
+  - family-names: "HM"
+    given-names: "Hemanth"
+repository-code: "https://github.com/hemanth/nullspan"
+url: "https://arxiv.org/abs/2612.12539"
+date-released: "2026-12-08"
+preferred-citation:
+  type: article
+  title: "Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens"
+  authors:
+    - family-names: "HM"
+      given-names: "Hemanth"
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.12539"
+  doi: "10.48550/arXiv.2612.12539"
+  url: "https://arxiv.org/abs/2612.12539"
