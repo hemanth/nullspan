@@ -5,6 +5,7 @@ title: "Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tr
 authors:
   - family-names: "HM"
     given-names: "Hemanth"
+    orcid: "https://orcid.org/0009-0003-9848-1155"
 repository-code: "https://github.com/hemanth/nullspan"
 url: "https://arxiv.org/abs/2612.12539"
 date-released: "2026-12-08"
@@ -14,6 +15,7 @@ preferred-citation:
   authors:
     - family-names: "HM"
       given-names: "Hemanth"
+      orcid: "https://orcid.org/0009-0003-9848-1155"
   year: 2026
   journal: "arXiv preprint arXiv:2612.12539"
   doi: "10.48550/arXiv.2612.12539"
